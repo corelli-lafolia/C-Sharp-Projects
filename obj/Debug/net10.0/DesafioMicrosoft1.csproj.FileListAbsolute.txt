@@ -1,0 +1,14 @@
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\bin\Debug\net10.0\DesafioMicrosoft1.exe
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\bin\Debug\net10.0\DesafioMicrosoft1.deps.json
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\bin\Debug\net10.0\DesafioMicrosoft1.runtimeconfig.json
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\bin\Debug\net10.0\DesafioMicrosoft1.dll
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\bin\Debug\net10.0\DesafioMicrosoft1.pdb
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\obj\Debug\net10.0\DesafioMicrosoft1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\obj\Debug\net10.0\DesafioMicrosoft1.AssemblyInfoInputs.cache
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\obj\Debug\net10.0\DesafioMicrosoft1.AssemblyInfo.cs
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\obj\Debug\net10.0\DesafioMicrosoft1.csproj.CoreCompileInputs.cache
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\obj\Debug\net10.0\DesafioMicrosoft1.dll
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\obj\Debug\net10.0\refint\DesafioMicrosoft1.dll
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\obj\Debug\net10.0\DesafioMicrosoft1.pdb
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\obj\Debug\net10.0\DesafioMicrosoft1.genruntimeconfig.cache
+C:\Users\pipi\Desktop\ProjetosCS\DesafioMicrosoft1\obj\Debug\net10.0\ref\DesafioMicrosoft1.dll
